@@ -54,3 +54,36 @@ nav .logo{margin-left:auto;font-size:1.1rem}nav .logo img{width:30px;height:30px
 #drawer summary,#drawer .row{display:block;width:100%;text-align:left;padding:14px 18px;font-weight:600;cursor:pointer}
 #drawer summary::after{content:"+";float:right}#drawer details[open] summary::after{content:"\2212"}
 #drawer li{font-size:1rem;font-weight:400;padding:8px 32px}
+
+
+/* Espacement amélioré sur ordinateur uniquement */
+@media (min-width: 761px) {
+  nav {
+    gap: 14px 36px;
+    padding: 24px clamp(40px, 6vw, 96px);
+  }
+
+  .right { gap: 32px; }
+
+  .panel {
+    padding: 30px clamp(40px, 6vw, 96px) 42px;
+    gap: 32px clamp(72px, 8vw, 120px);
+  }
+
+  .txt { padding: 120px 8vw 11vh; }
+
+  .prods {
+    max-width: 1120px;
+    column-gap: 28px;
+    row-gap: 28px;
+    padding: 112px clamp(40px, 7vw, 100px);
+  }
+
+  .prods h2 { margin-bottom: 20px; }
+
+  footer { padding: 76px clamp(40px, 7vw, 100px) 40px; }
+
+  .cols { gap: 48px; }
+
+  footer p { margin-top: 48px; padding-top: 22px; }
+}
