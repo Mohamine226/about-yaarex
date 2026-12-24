@@ -1,0 +1,16 @@
+
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "about.yaarex.com"
+        }
+      ],
+      "destination": "https://www.about.yaarex.com/:path*",
+      "permanent": true
+    }
+  ]
+}
