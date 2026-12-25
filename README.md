@@ -66,4 +66,5 @@ GitHub : [@Mohamine226](https://github.com/Mohamine226)
 
 ## 📄 Licence
 
-Ce projet est la propriété de Yaarex. Tous droits réservés.
+Ce projet est propriétaire. Tous droits réservés.
+Consultez le fichier [LICENSE](LICENSE) pour les conditions d'utilisation.
