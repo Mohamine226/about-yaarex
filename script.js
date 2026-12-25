@@ -1,6 +1,6 @@
 const v=document.querySelector('video'),p=document.getElementById('pause'),h=document.querySelector('header'),panel=document.querySelector('.panel'),btns=document.querySelectorAll('[data-m]');
 let cur=null;
-function show(m){cur=m;panel.hidden=!m;h.classList.toggle('open',!!m);
+function show(m){cur=m;panel.hidden=!m;panel.classList.toggle('all',m==='all');h.classList.toggle('open',!!m);
 btns.forEach(b=>b.setAttribute('aria-expanded',b.dataset.m===m));
 panel.querySelectorAll('[data-g]').forEach(g=>g.hidden=m!=='all'&&g.dataset.g!==m)}
 btns.forEach(b=>b.onmouseenter=b.onfocus=b.onclick=()=>show(b.dataset.m));
@@ -12,6 +12,6 @@ document.getElementById('burger').onclick=()=>d.showModal();
 document.getElementById('close').onclick=()=>d.close();
 d.onclick=e=>{if(e.target===d)d.close()};
 matchMedia('(min-width:761px)').onchange=e=>{if(e.matches)d.close()};
-p.onclick=()=>{v.paused?v.play():v.pause()};
+if(p){p.onclick=()=>{v.paused?v.play():v.pause()};
 v.onplay=()=>{p.textContent='||';p.setAttribute('aria-label','Mettre la vidéo en pause')};
-v.onpause=()=>{p.textContent='▶';p.setAttribute('aria-label','Lire la vidéo')};
+v.onpause=()=>{p.textContent='▶';p.setAttribute('aria-label','Lire la vidéo')};}

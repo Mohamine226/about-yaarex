@@ -87,3 +87,10 @@ nav .logo{margin-left:auto;font-size:1.1rem}nav .logo img{width:30px;height:30px
 
   footer p { margin-top: 48px; padding-top: 22px; }
 }
+
+/* Menus déroulants : effet vitre, listes sous le bouton choisi */
+header:hover,header:focus-within,header.open{background:rgba(217,219,224,.86);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px)}
+header .panel h2{font-weight:400;font-size:.9rem}
+header .panel li{font-size:1rem;font-weight:500;padding:4px 0}
+header .panel.all{justify-content:flex-end}
+@media(max-width:760px){header,header:hover,header:focus-within,header.open{-webkit-backdrop-filter:none;backdrop-filter:none}}
