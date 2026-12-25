@@ -41,3 +41,4 @@
 .page.book{--brand:#187d52}
 .res nav span:nth-of-type(odd){grid-column:1}.res nav span:nth-of-type(even){grid-column:2}
 .res nav span.about{grid-column:3}@media(max-width:760px){.res nav span.about{grid-column:2}}
+@media(min-width:761px){.res nav{grid-template-columns:repeat(3,minmax(0,260px))}.res nav .about{justify-self:start}}
